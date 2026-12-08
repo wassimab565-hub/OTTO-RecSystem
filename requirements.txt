@@ -1,0 +1,15 @@
+numpy
+pandas
+pyarrow
+matplotlib
+kaggle
+six
+pytest
+ipykernel
+psutil
+# torch: on Windows with an NVIDIA GPU install the CUDA build first:
+# python -m pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0
+lightgbm
+xgboost
+scikit-learn

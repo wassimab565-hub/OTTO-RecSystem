@@ -1,0 +1,40 @@
+# Data (keep folder structure only)
+/data/*
+!/data/*/
+/data/*/*
+!/data/*/.gitkeep
+
+# Outputs (keep folder structure only)
+/outputs/*
+!/outputs/*/
+/outputs/*/*
+!/outputs/*/.gitkeep
+
+# Raw and heavy files
+*.jsonl
+*.parquet
+*.zip
+*.csv
+
+# Models
+*.pkl
+*.joblib
+*.model
+*.ubj
+
+# Secrets
+kaggle.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
